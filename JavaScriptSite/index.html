@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Blackjack játék</h1>
+
+        <section class="game">
+            <div class="panel dealer">
+                <h2>Osztó</h2>
+                <div class="hand" id="dealer-hand"></div>
+                <div class="score" id="dealer-score">Pont: 0</div>
+            </div>
+
+            <div class="panel player">
+                <h2>Játékos</h2>
+                <div class="hand" id="player-hand"></div>
+                <div class="score" id="player-score">Pont: 0</div>
+            </div>
+        </section>
+
+        <div class="controls">
+            <button id="new-game">Új játék</button>
+            <button id="hit" disabled>Húzás</button>
+            <button id="stand" disabled>Állj</button>
+        </div>
+
+        <div class="info">
+            <p id="message"></p>
+            <p id="remaining">Maradék kártyák: -</p>
+        </div>
+    </main>
+</body>
+</html>

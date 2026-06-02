@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+
+body{
+    background: linear-gradient(135deg,#0b2a3a,#072b2f);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    width: 900px;
+    max-width: 95%;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.game{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.panel{
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 12px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.hand{
+    display: flex;
+    gap: 8px;
+    padding: 8px 0;
+    min-height: 120px;
+    align-items: center;
+}
+
+.hand img{
+    width: 92px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+}
+
+.controls{
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+button{
+    background: linear-gradient(180deg,#1e8f6e,#167a58);
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    margin: 0 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:disabled{
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.info{ 
+    text-align: center;
+    margin-top: 6px;
+}
+
+.score{
+    margin-top: 6px;
+}
